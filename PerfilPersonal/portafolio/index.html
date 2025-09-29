@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Portafolio - Luis Fernando</title>
+  <link rel="stylesheet" href="../assets/css/estilos.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="brand" href="../index.html">Luis Fernando</a>
+      <button id="darkModeToggle" aria-label="Cambiar tema oscuro/claro">🌙</button>
+      <button id="navToggle">☰</button>
+      <nav>
+        <ul>
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a class="active" href="index.html">Portafolio</a></li>
+          <li><a href="proyectos.html">Lista de Proyectos</a></li>
+          <li><a href="galeria.html">Galería de Imágenes</a></li>
+        </ul>
+      </nav>
+    </div>
+    <aside class="mobile-nav card" style="display:none"></aside>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>Portafolio de Proyectos</h1>
+      <p>Aquí muestro una selección de trabajos realizados(proyectos imaginarios). Haz clic para ver el estudio de caso.</p>
+      <div class="gallery">
+        <a href="notisite.html">
+            <img src="../assets/img/notisite.jpg" alt="Miniatura Proyecto NotiSite">
+            <p class="caption">NotiSite - Clon de Noticias</p>
+        </a>
+        <a href="taskapp.html">
+            <img src="../assets/img/taskapp.jpg" alt="Miniatura Proyecto TaskApp">
+            <p class="caption">TaskApp - Gestión de Tareas</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer><p class="container">© <span id="year"></span> Luis Fernando</p></footer>
+  <script src="../assets/js/scripts.js"></script>
+</body>
+</html>

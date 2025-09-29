@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Proyecto TaskApp - Estudio de Caso</title>
+  <link rel="stylesheet" href="../assets/css/estilos.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="brand" href="../../index.html">Luis Fernando</a>
+      <button id="navToggle">☰</button>
+      <nav>
+        <ul>
+          <li><a href="../../index.html">Inicio</a></li>
+          <li><a href="../index.html">Portafolio</a></li>
+        </ul>
+      </nav>
+    </div>
+    <aside class="mobile-nav card" style="display:none"></aside>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>Estudio de Caso: TaskApp</h1>
+      <img src="../assets/img/taskapp.jpg" alt="Captura del Proyecto TaskApp" style="max-width:100%; height:auto; border-radius:8px; margin-bottom:1rem;">
+
+      <h2>Resumen del Proyecto</h2>
+      <p><strong>TaskApp</strong> es una aplicación Full Stack para gestionar tareas. Permite al usuario crear, leer, actualizar y eliminar tareas (CRUD). Se implementó un *backend* básico para el manejo de datos.</p>
+      
+      <h3>Tecnologías Utilizadas</h3>
+      <ul>
+        <li>Frontend: HTML, CSS, JavaScript (manipulación del DOM)</li>
+        <li>Backend: Node.js (Express Framework)</li>
+        <li>Base de Datos: MongoDB</li>
+      </ul>
+
+      <h3>Desafíos Principales</h3>
+      <p>Configurar correctamente la conexión entre el servidor (Node) y la base de datos (Mongo), y manejar las peticiones asíncronas para actualizar la lista de tareas en tiempo real.</p>
+
+      <p><a href="#" target="_blank" rel="noopener noreferrer">Ver Proyecto en Vivo</a> | <a href="https://github.com/" target="_blank" rel="noopener noreferrer">Ver Código en GitHub</a></p>
+    </section>
+  </main>
+
+  <footer><p class="container">© <span id="year"></span> Luis Fernando</p></footer>
+  <script src="../assets/js/scripts.js"></script>
+</body>
+</html>

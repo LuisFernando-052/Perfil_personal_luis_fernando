@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ubicación</title>
+  <link rel="stylesheet" href="../assets/css/estilos.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="brand" href="../index.html">Luis Fernando</a>
+      <button id="darkModeToggle" aria-label="Cambiar tema oscuro/claro">🌙</button>
+      <button id="navToggle">☰</button>
+      <nav>
+        <ul>
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="index.html">Contacto</a></li> 
+          <li><a class="active" href="ubicacion.html">Ubicación</a></li> 
+        </ul>
+      </nav>
+    </div>
+    <aside class="mobile-nav card" style="display:none"></aside>
+  </header>
+  <main class="container">
+    <section class="card">
+      <h1>Contacto</h1>
+      <p>Completa el formulario para enviar un mensaje (envío simulado).</p>
+
+      <form class="contact-form">
+        <label for="nombre">Nombre</label>
+        <input id="nombre" name="nombre" type="text" required>
+
+        <label for="email">Correo electrónico</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+  <footer><p class="container">© <span id="year"></span> Luis Fernando</p></footer>
+  <script src="../assets/js/scripts.js"></script>
+</body>
+</html>
